@@ -33,4 +33,12 @@ In AVL, each surface is broken into 'sections' which are defined by the paramete
 
 Lets go ahead and change the Y-Coordinate of the tip section to be 40 instead of 20.
 ![](https://i.imgur.com/5MDCSYw.png)
-You will notice that the section you are editing has been highlighted in the image window to help visualize. The wing has also changed to reflect our new span of 80 units. 
+You will notice that the section you are editing has been highlighted in the image window to help visualize. The wing has also changed to reflect our new span of 80 units. Next lets add a new section, click 'New Section', then click 'yes' on the dialog box.
+
+![](https://i.imgur.com/kdGkJA0.png)
+A new section is added to the surface, and highlighted in the image. You will also notice in the 'Section' tab, the left side now shows the airfoil that was the tip of the previous section is the root of this section, while a third airfoil has been created as this section's tip at coordinates (0,50,0). 
+
+Maybe we want some taper and polyhedral. Where it says 'Section 2', lets make the chord = 6, X-location = 4, and Z-location = 3. 
+
+![](https://i.imgur.com/plpPMXf.png)
+You will see the image change to reflect the new surface geometry. Take a look at the different aircraft views to see the polyhedral better. You will also see that the 'Previous Section' button is available, which allows you to move between the sections to edit their parame5ters as you want. There is also a 'Delete Section' in case you want to remove a section. If you delete an inside section, it really just deletes the tip airfoil, so it will merge the next section's tip with the current root. 
